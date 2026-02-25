@@ -1,0 +1,5 @@
+{
+  "name": "Interactive Particle Image Effect",
+  "description": "An interactive canvas-based particle system that reconstructs an image and reacts to mouse movements with physics-based displacement.",
+  "requestFramePermissions": []
+}
